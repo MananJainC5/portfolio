@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manan Jain | Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts - Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f4f6fa',
+                            100: '#e9edf5',
+                            200: '#cbd5e7',
+                            300: '#9cb0d3',
+                            400: '#6885ba',
+                            500: '#47669e',
+                            600: '#364f80',
+                            700: '#2d3f67',
+                            800: '#1e2942',
+                            900: '#0f1424',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-brand-50 text-brand-900 font-sans antialiased">
+
+    <!-- Header / Navigation -->
+    <header class="fixed top-0 left-0 w-full bg-white/80 backdrop-blur-md z-50 border-b border-brand-100 transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="#" class="text-xl font-bold tracking-tight text-brand-800 hover:text-brand-600 transition-colors">
+                MJ<span class="text-brand-500">.</span>
+            </a>
+            <nav class="hidden md:flex space-x-8 text-sm font-medium text-brand-700">
+                <a href="#about" class="hover:text-brand-500 transition-colors">About</a>
+                <a href="#education" class="hover:text-brand-500 transition-colors">Education</a>
+                <a href="#experience" class="hover:text-brand-500 transition-colors">Experience</a>
+                <a href="#skills" class="hover:text-brand-500 transition-colors">Skills</a>
+                <a href="#contact" class="hover:text-brand-500 transition-colors">Contact</a>
+            </nav>
+            <div class="flex items-center space-x-4">
+                <a href="#contact" class="inline-flex items-center justify-center px-4 py-2 text-xs font-semibold tracking-wide text-white bg-brand-700 hover:bg-brand-600 rounded-lg shadow-sm transition-all duration-200 hover:-translate-y-0.5">
+                    Let's Connect
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden bg-gradient-to-b from-white to-brand-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="max-w-3xl">
+                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-brand-100 text-brand-700 mb-6 uppercase tracking-wider animate-fade-in">
+                    Available for Internships
+                </span>
+                <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-brand-900 mb-6 leading-tight">
+                    Hi, I'm <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-700 to-brand-500">Manan Jain</span>
+                </h1>
+                <p class="text-xl sm:text-2xl font-medium text-brand-700 mb-4">
+                    Computer Science & Engineering Student at MAIT
+                </p>
+                <p class="text-base sm:text-lg text-brand-600 mb-8 max-w-2xl leading-relaxed">
+                    Motivated front-end developer passionate about building highly responsive, user-friendly web applications, optimizing digital experiences, and implementing modern architectures.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#experience" class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-sm font-semibold rounded-xl text-white bg-brand-800 hover:bg-brand-700 shadow-md hover:shadow-lg transition-all duration-200 hover:-translate-y-0.5">
+                        View My Work
+                    </a>
+                    <a href="#contact" class="inline-flex items-center justify-center px-6 py-3 border border-brand-200 text-sm font-semibold rounded-xl text-brand-700 bg-white hover:bg-brand-100 hover:border-brand-300 transition-all duration-200 hover:-translate-y-0.5">
+                        Get in Touch
+                    </a>
+                </div>
+            </div>
+        </div>
+        <!-- Decorative blurred background element -->
+        <div class="absolute top-1/2 right-0 -translate-y-1/2 w-96 h-96 bg-brand-200/40 rounded-full blur-3xl -z-10 pointer-events-none"></div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="py-20 bg-white border-y border-brand-100">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                <div class="lg:col-span-4">
+                    <h2 class="text-xs font-bold tracking-widest text-brand-500 uppercase mb-2">About Me</h2>
+                    <p class="text-3xl font-extrabold text-brand-900 tracking-tight">My Drive & Vision</p>
+                </div>
+                <div class="lg:col-span-8 text-brand-600 space-y-6 text-lg leading-relaxed">
+                    <p>
+                        I am currently pursuing my B.Tech in Computer Science & Engineering at Maharaja Agrasen Institute of Technology (MAIT), Delhi. My deep interest in technology drives me to explore how clean code and beautiful user experiences intersect to solve real-world problems.
+                    </p>
+                    <p>
+                        With a strong foundation in core web technologies and modern frontend frameworks like React, I build responsive digital interfaces focused on performance and structural scalability. Beyond development, I have a passion for problem-solving and refining my approach to algorithms and structured data.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-20 bg-brand-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-12">
+                <h2 class="text-xs font-bold tracking-widest text-brand-500 uppercase mb-2">Education</h2>
+                <p class="text-3xl font-extrabold text-brand-900 tracking-tight">Academic Foundation</p>
+            </div>
+            
+            <div class="bg-white rounded-2xl p-6 sm:p-8 border border-brand-100 shadow-sm hover:shadow-md transition-shadow duration-300">
+                <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+                    <div>
+                        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-brand-100 text-brand-800 mb-3">
+                            2024 — 2028
+                        </span>
+                        <h3 class="text-xl font-bold text-brand-900">B.Tech in Computer Science & Engineering</h3>
+                        <p class="text-brand-600 mt-1 font-medium">Maharaja Agrasen Institute of Technology (MAIT)</p>
+                        <p class="text-brand-500 text-sm mt-0.5">Delhi, India</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Trainings Section -->
+    <section id="experience" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-16">
+                <h2 class="text-xs font-bold tracking-widest text-brand-500 uppercase mb-2">Experience & Training</h2>
+                <p class="text-3xl font-extrabold text-brand-900 tracking-tight">Technical Development Timeline</p>
+            </div>
+
+            <div class="relative border-l-2 border-brand-100 ml-4 md:ml-6 space-y-12">
+                <!-- Timeline Item 1: Training -->
+                <div class="relative pl-8 md:pl-10">
+                    <!-- Timeline dot -->
+                    <div class="absolute -left-[9px] top-1.5 bg-brand-600 border-4 border-white w-4 h-4 rounded-full shadow-sm"></div>
+                    
+                    <div class="bg-brand-50 rounded-2xl p-6 md:p-8 border border-brand-100 transition-all duration-200 hover:border-brand-200">
+                        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2 mb-4">
+                            <div>
+                                <h3 class="text-xl font-bold text-brand-900">Frontend Development Training</h3>
+                                <p class="text-brand-600 font-medium">1stop | Virtual Platform</p>
+                            </div>
+                            <span class="inline-flex items-center text-sm font-semibold text-brand-600 bg-white border border-brand-100 rounded-lg px-3 py-1 self-start md:self-center">
+                                Jul 2025 — Sep 2025
+                            </span>
+                        </div>
+                        <ul class="space-y-3 text-brand-600 list-disc list-inside marker:text-brand-400">
+                            <li>Built clean, responsive, and cross-browser user web interfaces utilizing HTML5, CSS3, JavaScript, and React framework.</li>
+                            <li>Optimized frontend code architectures and implementation to elevate overall website UI/UX design and drive better user engagement metrics.</li>
+                            <li>Acquired deep industry knowledge surrounding modern workflows, software version control using Git, and collaborative Agile development methodologies.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 2: Extra Curricular -->
+                <div class="relative pl-8 md:pl-10">
+                    <!-- Timeline dot -->
+                    <div class="absolute -left-[9px] top-1.5 bg-brand-400 border-4 border-white w-4 h-4 rounded-full shadow-sm"></div>
+                    
+                    <div class="bg-brand-50 rounded-2xl p-6 md:p-8 border border-brand-100 transition-all duration-200 hover:border-brand-200">
+                        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2 mb-4">
+                            <div>
+                                <h3 class="text-xl font-bold text-brand-900">Active Technical Community Member</h3>
+                                <p class="text-brand-600 font-medium">IOSD Student Chapter | MAIT</p>
+                            </div>
+                            <span class="inline-flex items-center text-sm font-semibold text-brand-600 bg-white border border-brand-100 rounded-lg px-3 py-1 self-start md:self-center">
+                                Ongoing Academic Engagement
+                            </span>
+                        </div>
+                        <ul class="space-y-3 text-brand-600 list-disc list-inside marker:text-brand-400">
+                            <li>Actively participated in complex technical events, collaborative coding sessions, and continuous workshops focused heavily on modern software development.</li>
+                            <li>Partnered with engineering peers on innovative tech tracks to cultivate advanced engineering paradigms within a peer-driven technical community.</li>
+                            <li>Honed real-world group-centric project operations, refining both core soft interpersonal communications and cross-discipline technical teamwork values.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Matrix Section -->
+    <section id="skills" class="py-20 bg-brand-50 border-t border-brand-100">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-12">
+                <h2 class="text-xs font-bold tracking-widest text-brand-500 uppercase mb-2">Skills Matrix</h2>
+                <p class="text-3xl font-extrabold text-brand-900 tracking-tight">Core Capabilities & Technologies</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Group 1: Core Languages -->
+                <div class="bg-white p-6 rounded-2xl border border-brand-100 shadow-sm">
+                    <div class="w-10 h-10 rounded-xl bg-brand-100 text-brand-700 flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-code text-lg"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-brand-900 mb-4">Core Programming</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-brand-50 border border-brand-100 rounded-lg text-sm text-brand-700 font-medium">C++ Programming</span>
+                        <span class="px-3 py-1 bg-brand-50 border border-brand-100 rounded-lg text-sm text-brand-700 font-medium">Python</span>
+                        <span class="px-3 py-1 bg-brand-50 border border-brand-100 rounded-lg text-sm text-brand-700 font-medium">JavaScript</span>
+                    </div>
+                </div>
+
+                <!-- Group 2: Web Engineering -->
+                <div class="bg-white p-6 rounded-2xl border border-brand-100 shadow-sm">
+                    <div class="w-10 h-10 rounded-xl bg-brand-100 text-brand-700 flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-laptop-code text-lg"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-brand-900 mb-4">Frontend Web Development</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-brand-50 border border-brand-100 rounded-lg text-sm text-brand-700 font-medium">HTML5</span>
+                        <span class="px-3 py-1 bg-brand-50 border border-brand-100 rounded-lg text-sm text-brand-700 font-medium">CSS3</span>
+                        <span class="px-3 py-1 bg-brand-50 border border-brand-100 rounded-lg text-sm text-brand-700 font-medium">React</span>
+                        <span class="px-3 py-1 bg-brand-50 border border-brand-100 rounded-lg text-sm text-brand-700 font-medium">Responsive Web Design</span>
+                    </div>
+                </div>
+
+                <!-- Group 3: Engineering Paradigms -->
+                <div class="bg-white p-6 rounded-2xl border border-brand-100 shadow-sm">
+                    <div class="w-10 h-10 rounded-xl bg-brand-100 text-brand-700 flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-gears text-lg"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-brand-900 mb-4">Methodologies & Tools</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-brand-50 border border-brand-100 rounded-lg text-sm text-brand-700 font-medium">Data Structures</span>
+                        <span class="px-3 py-1 bg-brand-50 border border-brand-100 rounded-lg text-sm text-brand-700 font-medium">Problem Solving</span>
+                        <span class="px-3 py-1 bg-brand-50 border border-brand-100 rounded-lg text-sm text-brand-700 font-medium">Git (Version Control)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer Section -->
+    <footer id="contact" class="bg-brand-900 text-white pt-20 pb-10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 pb-16 border-b border-brand-800">
+                <div>
+                    <h2 class="text-xs font-bold tracking-widest text-brand-400 uppercase mb-2">Connect With Me</h2>
+                    <p class="text-3xl font-extrabold tracking-tight mb-6">Let's build something beautiful together.</p>
+                    <p class="text-brand-300 text-base max-w-md leading-relaxed mb-8">
+                        I am actively searching for a Web Developer Internship to channel my engineering skills and contribute to commercial-grade frontend systems. Drop a line if you want to collaborate!
+                    </p>
+                    <div class="space-y-4 text-brand-200">
+                        <div class="flex items-center space-x-3">
+                            <i class="fa-regular fa-envelope text-brand-400 w-5"></i>
+                            <a href="mailto:jainmanan815@gmail.com" class="hover:text-white transition-colors">jainmanan815@gmail.com</a>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fa-solid fa-phone text-brand-400 w-5"></i>
+                            <a href="tel:+919971512004" class="hover:text-white transition-colors">+91 9971512004</a>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fa-solid fa-location-dot text-brand-400 w-5"></i>
+                            <span>Delhi, India</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col justify-between items-start md:items-end">
+                    <div class="w-full md:w-auto space-y-4">
+                        <h3 class="text-sm font-semibold text-brand-400 uppercase tracking-wider mb-2">Professional Links</h3>
+                        <div class="flex flex-col space-y-3">
+                            <a href="mailto:jainmanan815@gmail.com" target="_blank" class="inline-flex items-center text-brand-200 hover:text-white transition-colors gap-2">
+                                <i class="fa-solid fa-envelope"></i> Email Contact
+                            </a>
+                            <!-- Placeholder links to adjust with your verified handles -->
+                            <a href="#" target="_blank" class="inline-flex items-center text-brand-200 hover:text-white transition-colors gap-2">
+                                <i class="fa-brands fa-linkedin-in"></i> LinkedIn Profile
+                            </a>
+                            <a href="#" target="_blank" class="inline-flex items-center text-brand-200 hover:text-white transition-colors gap-2">
+                                <i class="fa-brands fa-github"></i> GitHub Repositories
+                            </a>
+                        </div>
+                        <div class="pt-4">
+                            <a href="#" class="inline-flex items-center justify-center px-5 py-3 border border-brand-700 hover:border-brand-500 text-sm font-semibold rounded-xl text-white bg-brand-800/50 hover:bg-brand-800 transition-all duration-200">
+                                <i class="fa-regular fa-file-pdf mr-2"></i> Download PDF Resume
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-sm text-brand-400 gap-4">
+                <p>&copy; 2026 Manan Jain. All rights reserved.</p>
+                <div class="flex space-x-6">
+                    <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
